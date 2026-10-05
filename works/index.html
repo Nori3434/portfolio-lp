@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>前職の実案件と自主制作の画面</title>
+    <meta name="robots" content="noindex" />
+    <style>
+      :root {
+        --bg: #faf8f3;
+        --panel: #fffdf9;
+        --ink: #1c1a17;
+        --muted: #6f6a62;
+        --line: #e7e1d6;
+        --accent-ink: #9a5f18;
+        --shadow:
+          0 1px 2px rgba(28, 26, 23, 0.04),
+          0 12px 32px -12px rgba(28, 26, 23, 0.18);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+          "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header {
+        padding: 28px 0 20px;
+        border-bottom: 1px solid var(--line);
+      }
+      .back {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--accent-ink);
+        text-decoration: none;
+      }
+      header h1 {
+        margin-top: 14px;
+        font-size: clamp(22px, 4vw, 30px);
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+      }
+      header p {
+        margin-top: 8px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .work {
+        padding: 44px 0 8px;
+        scroll-margin-top: 12px;
+      }
+      .sec-label {
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        color: var(--muted);
+        font-weight: 700;
+      }
+      .work h2 {
+        margin-top: 6px;
+        font-size: clamp(19px, 3vw, 24px);
+        letter-spacing: -0.01em;
+      }
+      .spec {
+        margin-top: 6px;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+      .shots {
+        margin-top: 18px;
+        display: grid;
+        gap: 20px;
+        grid-template-columns: minmax(0, 1fr) 260px;
+        align-items: start;
+      }
+      .shots .sp {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+      figcaption {
+        font-size: 12.5px;
+        font-weight: 700;
+        color: var(--muted);
+        margin-bottom: 6px;
+      }
+      .frame {
+        max-height: 560px;
+        overflow-y: auto;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+      }
+      .sp .frame {
+        max-height: 1140px;
+      }
+      .frame img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      footer {
+        margin-top: 52px;
+        border-top: 1px solid var(--line);
+        padding: 30px 0 56px;
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+      @media (max-width: 760px) {
+        .shots {
+          grid-template-columns: 1fr;
+        }
+        .shots .sp {
+          grid-column: auto;
+          grid-row: auto;
+          max-width: 300px;
+        }
+        .frame,
+        .sp .frame {
+          max-height: 520px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="back" href="../">← ポートフォリオに戻る</a>
+        <h1>前職の実案件と自主制作の画面</h1>
+        <p>
+          各画面は枠の中をスクロールすると下まで見られます。前職の実案件は、守秘のため店名・地名などを伏せ、ロゴや写真の一部をぼかしています。
+        </p>
+      </header>
+
+      <section class="work" id="stay">
+        <div class="sec-label">前職の実案件</div>
+        <h2>宿泊施設（ゲストハウス）のサイト</h2>
+        <p class="spec">
+          3ページ（トップ・客室・施設）｜HTML /
+          SCSS、jQuery、bxSlider、レスポンシブ｜担当：コーディング（デザインは支給）｜現在は公開終了
+        </p>
+        <div class="shots">
+          <figure>
+            <figcaption>PC｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/stay-top-pc.jpg" width="1366" height="4194"
+                alt="宿泊施設サイトのトップ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure class="sp">
+            <figcaption>スマホ｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/stay-top-sp.jpg" width="390" height="5190"
+                alt="宿泊施設サイトのトップ（スマホ）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure>
+            <figcaption>PC｜客室</figcaption>
+            <div class="frame">
+              <img
+                src="img/stay-room-pc.jpg" width="1366" height="1659"
+                alt="宿泊施設サイトの客室ページ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="work" id="bakery">
+        <div class="sec-label">前職の実案件</div>
+        <h2>地方のパンメーカーのコーポレートサイト</h2>
+        <p class="spec">
+          7ページ（会社概要・事業・商品・沿革など）｜HTML /
+          SCSS、jQuery、bxSlider、drawer.js、Web
+          フォント｜担当：コーディング（デザインは支給）｜現在はリニューアル済み
+        </p>
+        <div class="shots">
+          <figure>
+            <figcaption>PC｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/bakery-top-pc.jpg" width="1366" height="7005"
+                alt="パンメーカーサイトのトップ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure class="sp">
+            <figcaption>スマホ｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/bakery-top-sp.jpg" width="390" height="6819"
+                alt="パンメーカーサイトのトップ（スマホ）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure>
+            <figcaption>PC｜商品紹介</figcaption>
+            <div class="frame">
+              <img
+                src="img/bakery-products-pc.jpg" width="1366" height="2942"
+                alt="パンメーカーサイトの商品紹介ページ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="work" id="lp">
+        <div class="sec-label">前職の実案件</div>
+        <h2>カフェの通販商品（ローストビーフ）の LP</h2>
+        <p class="spec">
+          2ページ（トップ・商品詳細）｜HTML / SCSS、jQuery、bxSlider、Font
+          Awesome、Adobe
+          Fonts｜担当：コーディング（デザインは支給）
+        </p>
+        <div class="shots">
+          <figure>
+            <figcaption>PC｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/lp-top-pc.jpg" width="1366" height="5348"
+                alt="通販商品 LP のトップ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure class="sp">
+            <figcaption>スマホ｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/lp-top-sp.jpg" width="391" height="8110"
+                alt="通販商品 LP のトップ（スマホ）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure>
+            <figcaption>PC｜商品詳細</figcaption>
+            <div class="frame">
+              <img
+                src="img/lp-detail-pc.jpg" width="1366" height="3466"
+                alt="通販商品 LP の商品詳細ページ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="work" id="school">
+        <div class="sec-label">自主制作</div>
+        <h2>学校サイトを想定した自主制作</h2>
+        <p class="spec">
+          9ページ（お知らせ一覧・行事予定など）｜HTML /
+          SCSS、jQuery、bxSlider、drawer.js、レスポンシブ｜実在しない学校です。WordPress
+          の導入を検証するために作りました
+        </p>
+        <div class="shots">
+          <figure>
+            <figcaption>PC｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/school-top-pc.jpg" width="1366" height="3733"
+                alt="学校サイトのトップ（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure class="sp">
+            <figcaption>スマホ｜トップ</figcaption>
+            <div class="frame">
+              <img
+                src="img/school-top-sp.jpg" width="390" height="3567"
+                alt="学校サイトのトップ（スマホ）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+          <figure>
+            <figcaption>PC｜お知らせ一覧</figcaption>
+            <div class="frame">
+              <img
+                src="img/school-news-pc.jpg" width="1366" height="1412"
+                alt="学校サイトのお知らせ一覧（PC）"
+                loading="lazy"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <footer>
+        <a class="back" href="../">← ポートフォリオに戻る</a>
+      </footer>
+    </div>
+  </body>
+</html>
