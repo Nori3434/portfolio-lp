@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2311233f'/><text x='16' y='23.5' font-family='sans-serif' font-size='21' font-weight='700' text-anchor='middle' fill='%23ff7a1a'>M</text></svg>" />
     <title>
       MOVÉ Academy｜未経験から、動画で稼ぐ力を。動画編集オンライン講座
     </title>
@@ -1747,7 +1748,7 @@
       }
       .foot-tag {
         font-size: 0.78rem;
-        color: #6b7c97;
+        color: #6e7f99;
         margin-top: 8px;
         max-width: 30em;
         line-height: 1.7;
@@ -1797,7 +1798,7 @@
         margin-top: 26px;
         text-align: center;
         font-size: 0.72rem;
-        color: #5e6f8a;
+        color: #6c7f9b;
         line-height: 1.8;
       }
       .foot-bottom .dis {
@@ -1827,10 +1828,17 @@
         align-items: center;
         gap: 12px;
         transform: translateY(110%);
-        transition: transform 0.4s var(--ease);
+        visibility: hidden;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s linear 0.4s;
       }
       .sticky-cta.show {
         transform: translateY(0);
+        visibility: visible;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s;
       }
       .sticky-cta .sc-info {
         flex: 1;
@@ -2035,7 +2043,7 @@
     <!-- ② HEADER -->
     <header class="nav">
       <div class="wrap nav-in">
-        <a href="#" class="logo" aria-label="MOVÉ Academy ホーム">
+        <a href="#" class="logo" aria-label="MOVÉACADEMY ホーム">
           <svg class="mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
             <rect width="40" height="40" rx="11" fill="#11233F" />
             <path d="M15 13.5v13l11-6.5-11-6.5Z" fill="#FF7A1A" />
@@ -2051,6 +2059,7 @@
       </div>
     </header>
 
+    <main>
     <!-- ③ HERO -->
     <section class="hero" aria-labelledby="hero-h">
       <div class="wrap hero-grid">
@@ -2699,7 +2708,7 @@
         <div class="voice-grid">
           <div class="voice-card reveal">
             <span class="quote" aria-hidden="true">”</span>
-            <div class="voice-stars" aria-label="5段階評価のイメージ">
+            <div class="voice-stars" role="img" aria-label="5段階評価のイメージ">
               <svg viewBox="0 0 24 24" fill="#FF7A1A" aria-hidden="true">
                 <path
                   d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14 2.1 9.2 9 8.3 12 2Z"
@@ -2742,7 +2751,7 @@
           </div>
           <div class="voice-card reveal d1">
             <span class="quote" aria-hidden="true">”</span>
-            <div class="voice-stars" aria-label="5段階評価のイメージ">
+            <div class="voice-stars" role="img" aria-label="5段階評価のイメージ">
               <svg viewBox="0 0 24 24" fill="#FF7A1A" aria-hidden="true">
                 <path
                   d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14 2.1 9.2 9 8.3 12 2Z"
@@ -2785,7 +2794,7 @@
           </div>
           <div class="voice-card reveal d2">
             <span class="quote" aria-hidden="true">”</span>
-            <div class="voice-stars" aria-label="5段階評価のイメージ">
+            <div class="voice-stars" role="img" aria-label="5段階評価のイメージ">
               <svg viewBox="0 0 24 24" fill="#FF7A1A" aria-hidden="true">
                 <path
                   d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14 2.1 9.2 9 8.3 12 2Z"
@@ -2828,7 +2837,7 @@
           </div>
           <div class="voice-card reveal d3">
             <span class="quote" aria-hidden="true">”</span>
-            <div class="voice-stars" aria-label="5段階評価のイメージ">
+            <div class="voice-stars" role="img" aria-label="5段階評価のイメージ">
               <svg viewBox="0 0 24 24" fill="#FF7A1A" aria-hidden="true">
                 <path
                   d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14 2.1 9.2 9 8.3 12 2Z"
@@ -3174,6 +3183,8 @@
         </p>
       </div>
     </section>
+
+    </main>
 
     <!-- ⑭ FOOTER -->
     <footer>

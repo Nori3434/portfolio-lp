@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232a2a3d'/><text x='16' y='23.5' font-family='sans-serif' font-size='21' font-weight='700' text-anchor='middle' fill='%23b0894e'>N</text></svg>" />
     <title>
       NOCTÉLA リンクルナイトリペアセラム｜眠っている間に、ハリ宣言。
     </title>
@@ -13,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho+B1:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -1746,7 +1747,7 @@
         max-width: 300px;
         line-height: 1.9;
         font-size: 0.74rem;
-        color: rgba(237, 230, 215, 0.5);
+        color: rgba(237, 230, 215, 0.52);
       }
       .foot-links {
         display: flex;
@@ -1778,7 +1779,7 @@
         border-top: 1px solid rgba(255, 255, 255, 0.08);
         font-size: 0.7rem;
         line-height: 1.95;
-        color: rgba(237, 230, 215, 0.42);
+        color: rgba(237, 230, 215, 0.52);
       }
       .tokusho dl {
         display: grid;
@@ -1815,7 +1816,7 @@
         flex-wrap: wrap;
         gap: 12px;
         font-size: 0.68rem;
-        color: rgba(237, 230, 215, 0.35);
+        color: rgba(237, 230, 215, 0.52);
         letter-spacing: 0.04em;
       }
       @media (max-width: 560px) {
@@ -1845,11 +1846,18 @@
         border-top: 1px solid var(--line);
         padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0));
         transform: translateY(110%);
-        transition: transform 0.5s var(--ease);
+        visibility: hidden;
+        transition:
+          transform 0.5s var(--ease),
+          visibility 0s linear 0.5s;
         display: none;
       }
       .sticky-cta.show {
         transform: translateY(0);
+        visibility: visible;
+        transition:
+          transform 0.5s var(--ease),
+          visibility 0s;
       }
       .sticky-inner {
         display: flex;
@@ -1922,7 +1930,7 @@
     <!-- HEADER -->
     <header class="site">
       <div class="wrap nav">
-        <a href="#top" class="wordmark" aria-label="NOCTÉLA ホーム"
+        <a href="#top" class="wordmark" aria-label="NOCTÉLAノクテラ ホーム"
           >NOCTÉLA<span>ノクテラ</span></a
         >
         <a href="#offer" class="nav-cta">初回 ¥1,980 で試す</a>
@@ -2659,7 +2667,7 @@
           </div>
           <div class="voice-grid">
             <article class="voice-card reveal">
-              <div class="voice-stars" aria-label="5段階評価で5">
+              <div class="voice-stars" role="img" aria-label="5段階評価で5">
                 <svg viewBox="0 0 24 24">
                   <path
                     d="M12 2l2.9 6.3L22 9.3l-5 4.6 1.3 6.9L12 17.5 5.7 20.8 7 13.9 2 9.3l7.1-1z"
@@ -2695,7 +2703,7 @@
             </article>
 
             <article class="voice-card reveal d1">
-              <div class="voice-stars" aria-label="5段階評価で5">
+              <div class="voice-stars" role="img" aria-label="5段階評価で5">
                 <svg viewBox="0 0 24 24">
                   <path
                     d="M12 2l2.9 6.3L22 9.3l-5 4.6 1.3 6.9L12 17.5 5.7 20.8 7 13.9 2 9.3l7.1-1z"
@@ -2731,7 +2739,7 @@
             </article>
 
             <article class="voice-card reveal d2">
-              <div class="voice-stars" aria-label="5段階評価で4">
+              <div class="voice-stars" role="img" aria-label="5段階評価で4">
                 <svg viewBox="0 0 24 24">
                   <path
                     d="M12 2l2.9 6.3L22 9.3l-5 4.6 1.3 6.9L12 17.5 5.7 20.8 7 13.9 2 9.3l7.1-1z"
@@ -2767,7 +2775,7 @@
             </article>
 
             <article class="voice-card reveal d3">
-              <div class="voice-stars" aria-label="5段階評価で5">
+              <div class="voice-stars" role="img" aria-label="5段階評価で5">
                 <svg viewBox="0 0 24 24">
                   <path
                     d="M12 2l2.9 6.3L22 9.3l-5 4.6 1.3 6.9L12 17.5 5.7 20.8 7 13.9 2 9.3l7.1-1z"

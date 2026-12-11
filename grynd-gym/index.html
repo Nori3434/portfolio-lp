@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b0b0f'/><text x='16' y='23.5' font-family='sans-serif' font-size='21' font-weight='700' text-anchor='middle' fill='%23c6f432'>G</text></svg>" />
     <title>
       GRYND（グラインド）｜3ヶ月後の自分に、賭ける。完全個室パーソナルジム
     </title>
@@ -1501,7 +1502,7 @@
         font-weight: 600;
         font-size: 0.76rem;
         letter-spacing: 0.06em;
-        color: var(--ink-35);
+        color: rgba(242, 242, 239, 0.49);
         display: flex;
         flex-wrap: wrap;
         gap: 6px 16px;
@@ -1537,10 +1538,17 @@
         align-items: center;
         gap: 12px;
         transform: translateY(115%);
-        transition: transform 0.4s var(--ease);
+        visibility: hidden;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s linear 0.4s;
       }
       .sticky-cta.show {
         transform: translateY(0);
+        visibility: visible;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s;
       }
       .sticky-cta .scopy {
         flex: 1;

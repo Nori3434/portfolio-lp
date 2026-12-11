@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%233fa34d'/><text x='16' y='23.5' font-family='sans-serif' font-size='21' font-weight='700' text-anchor='middle' fill='%23ffffff'>G</text></svg>" />
     <title>
       GREENA
       グリーナ｜足りない野菜、ごくっと習慣に。国産大麦若葉のグリーンスムージー
@@ -290,7 +291,7 @@
       }
       .btn-cta {
         background: var(--citrus);
-        color: var(--green-dd);
+        color: #23672d;
         padding: 11px 22px;
         font-size: 0.92rem;
         box-shadow: 0 9px 0 -2px var(--citrus-d);
@@ -494,7 +495,7 @@
         font-family: var(--round);
         font-weight: 700;
         font-size: 0.76rem;
-        color: var(--green-d);
+        color: #2e873c;
         background: var(--white);
         border: 1.5px solid var(--line);
         padding: 6px 13px;
@@ -1164,13 +1165,13 @@
       .foot-disc {
         margin-top: 26px;
         font-size: 0.72rem;
-        color: rgba(255, 255, 255, 0.5);
+        color: rgba(255, 255, 255, 0.53);
         line-height: 1.8;
       }
       .foot-copy {
         margin-top: 18px;
         font-size: 0.72rem;
-        color: rgba(255, 255, 255, 0.42);
+        color: rgba(255, 255, 255, 0.53);
       }
 
       /* ===== sticky mobile cta ===== */
@@ -1189,10 +1190,17 @@
         gap: 12px;
         box-shadow: 0 -8px 24px -16px rgba(47, 138, 61, 0.5);
         transform: translateY(110%);
-        transition: transform 0.4s var(--ease);
+        visibility: hidden;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s linear 0.4s;
       }
       .sticky-cta.show {
         transform: translateY(0);
+        visibility: visible;
+        transition:
+          transform 0.4s var(--ease),
+          visibility 0s;
       }
       .sticky-cta .s-price {
         flex: none;
@@ -1349,7 +1357,7 @@
     <!-- ② HEADER -->
     <header class="site-head">
       <div class="wrap head-in">
-        <a class="brand" href="#top" aria-label="GREENA ホーム">
+        <a class="brand" href="#top" aria-label="GREENA AOJIRU ホーム">
           <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
             <circle cx="20" cy="20" r="20" fill="#3FA34D" />
             <path d="M20 31C13 31 9 25 9 18c7 0 11 4 11 11Z" fill="#aed581" />
@@ -2229,7 +2237,7 @@
           </div>
           <div class="voice-grid">
             <div class="voice reveal d1">
-              <div class="stars" aria-label="5段階評価のイメージ">
+              <div class="stars" role="img" aria-label="5段階評価のイメージ">
                 <svg viewBox="0 0 20 20" aria-hidden="true">
                   <path
                     d="M10 1l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"
@@ -2277,7 +2285,7 @@
               </div>
             </div>
             <div class="voice reveal d2">
-              <div class="stars" aria-label="5段階評価のイメージ">
+              <div class="stars" role="img" aria-label="5段階評価のイメージ">
                 <svg viewBox="0 0 20 20" aria-hidden="true">
                   <path
                     d="M10 1l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"
@@ -2325,7 +2333,7 @@
               </div>
             </div>
             <div class="voice reveal d1">
-              <div class="stars" aria-label="5段階評価のイメージ">
+              <div class="stars" role="img" aria-label="5段階評価のイメージ">
                 <svg viewBox="0 0 20 20" aria-hidden="true">
                   <path
                     d="M10 1l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"
@@ -2374,7 +2382,7 @@
               </div>
             </div>
             <div class="voice reveal d2">
-              <div class="stars" aria-label="5段階評価のイメージ">
+              <div class="stars" role="img" aria-label="5段階評価のイメージ">
                 <svg viewBox="0 0 20 20" aria-hidden="true">
                   <path
                     d="M10 1l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9 4.8 17.6l1-5.8L1.5 7.7l5.9-.9z"
