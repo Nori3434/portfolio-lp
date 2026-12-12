@@ -181,6 +181,12 @@
         opacity: 1;
         transform: none;
       }
+      /* The hero copy and mock are visible from the first paint and only
+         slide up. Hiding them until the script ran delayed the largest
+         paint. The trust band below them still fades in on scroll. */
+      .hero-grid .reveal {
+        opacity: 1;
+      }
       .reveal.d1 {
         transition-delay: 0.08s;
       }
@@ -3552,7 +3558,7 @@
             io.observe(el);
           });
           /* Fallback: IntersectionObserver's first callback can miss
-             above-the-fold items, leaving the hero blank until scroll.
+             above-the-fold items, leaving the hero shifted down until scroll.
              Double rAF guarantees layout is settled, then reveal anything
              already inside the viewport. */
           requestAnimationFrame(function () {
