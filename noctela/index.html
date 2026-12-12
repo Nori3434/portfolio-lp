@@ -164,6 +164,11 @@
         opacity: 1;
         transform: none;
       }
+      /* The hero is visible from the first paint and only slides up.
+         Hiding it until the script ran delayed the largest paint. */
+      .hero .reveal {
+        opacity: 1;
+      }
       .reveal.d1 {
         transition-delay: 0.08s;
       }
@@ -3333,7 +3338,7 @@
           });
           /* Fallback: reveal above-the-fold elements on load.
              IntersectionObserver's initial callback can miss already-in-view
-             items, leaving the hero blank until the first scroll. */
+             items, leaving the hero shifted down until the first scroll. */
           requestAnimationFrame(function () {
             requestAnimationFrame(function () {
               reveals.forEach(function (el) {
