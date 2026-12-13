@@ -37,10 +37,14 @@
         --navy-70: #3a4d6e;
         --orange: #ff7a1a;
         --orange-dark: #e8650a;
+        --orange-text: #bd4f00; /* AA text on --paper / --paper-2 */
+        --orange-text-w: #c45200; /* AA with white */
+        --orange-dark-text: #b75008; /* AA on --orange-soft */
         --orange-soft: #fff3e9;
         --ink: #16213a;
         --ink-70: #475066;
         --ink-50: #6b7385;
+        --ink-50-text: #686f81;
         --line: #e6e9f0;
         --paper: #ffffff;
         --paper-2: #f6f8fb;
@@ -228,7 +232,7 @@
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        background: var(--orange);
+        background: var(--orange-text-w);
         color: #fff;
         font-weight: 700;
         font-size: 0.86rem;
@@ -243,7 +247,7 @@
       }
       .nav-cta:hover {
         transform: translateY(-2px);
-        background: var(--orange-dark);
+        background: var(--orange-dark-text);
         box-shadow: 0 12px 24px -8px rgba(255, 122, 26, 0.8);
       }
       .nav-cta svg {
@@ -663,7 +667,7 @@
       }
       .logos-lead {
         font-size: 0.74rem;
-        color: var(--ink-50);
+        color: var(--ink-50-text);
         font-weight: 700;
         letter-spacing: 0.06em;
       }
@@ -697,7 +701,7 @@
         font-size: 0.78rem;
         font-weight: 800;
         letter-spacing: 0.14em;
-        color: var(--orange);
+        color: var(--orange-text);
         margin-bottom: 14px;
         text-transform: uppercase;
       }
@@ -791,7 +795,7 @@
       }
       .worry-bridge h3 em {
         font-style: normal;
-        color: var(--orange);
+        color: var(--orange-text);
       }
 
       /* ===== benefits ===== */
@@ -955,7 +959,7 @@
         font-size: 0.66rem;
         font-weight: 800;
         letter-spacing: 0.06em;
-        color: var(--orange-dark);
+        color: var(--orange-dark-text);
         background: var(--orange-soft);
         padding: 4px 11px;
         border-radius: 6px;
@@ -1081,7 +1085,7 @@
       }
       .instr-info h3 em {
         font-style: normal;
-        color: var(--orange);
+        color: var(--orange-text-w);
       }
       .instr-info p {
         font-size: 0.92rem;
@@ -1109,7 +1113,7 @@
       }
       .instr-stats .isn span {
         font-size: 0.82rem;
-        color: var(--orange);
+        color: var(--orange-text-w);
       }
       .instr-stats .isl {
         font-size: 0.68rem;
@@ -1122,7 +1126,7 @@
       .results .sample-flag {
         text-align: center;
         font-size: 0.76rem;
-        color: var(--ink-50);
+        color: var(--ink-50-text);
         margin: -34px auto 36px;
         max-width: 600px;
         background: var(--orange-soft);
@@ -1157,7 +1161,7 @@
       }
       .res-stat .big .un {
         font-size: 0.92rem;
-        color: var(--orange);
+        color: var(--orange-text-w);
         font-weight: 800;
         margin-left: 3px;
       }

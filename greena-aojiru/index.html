@@ -44,11 +44,17 @@
         --green: #3fa34d;
         --green-d: #2f8a3d;
         --green-dd: #246b2f;
+        --green-text: #307b3a; /* AA text on --mint / --cream */
+        --green-d-text: #2a7c37;
         --leaf: #8bc34a;
         --leaf-l: #aed581;
+        --leaf-text: #59802b;
         --citrus: #ffcb3d;
         --citrus-d: #f5b400;
+        --citrus-text: #946d00;
         --berry: #ef6a6a;
+        --berry-text: #d61717;
+        --berry-fill: #e61b1b; /* AA under white text */
         --white: #ffffff;
         --round: "Zen Maru Gothic", "Noto Sans JP", sans-serif;
         --sans: "Noto Sans JP", sans-serif;
@@ -121,7 +127,7 @@
         font-weight: 700;
         font-size: 0.74rem;
         letter-spacing: 0.16em;
-        color: var(--green);
+        color: var(--green-text);
         background: var(--mint);
         padding: 6px 15px 5px;
         border-radius: 999px;
@@ -158,7 +164,7 @@
       }
       .note {
         font-size: 0.72rem;
-        color: var(--ink-50);
+        color: #6a7264;
         line-height: 1.7;
         letter-spacing: 0.01em;
       }
@@ -469,7 +475,7 @@
         font-family: var(--round);
         font-weight: 700;
         font-size: 0.78rem;
-        color: var(--berry);
+        color: var(--berry-text);
         background: #fdecec;
         padding: 3px 9px;
         border-radius: 999px;
@@ -617,7 +623,7 @@
         color: var(--green-dd);
       }
       .problem-bridge .hl {
-        color: var(--green);
+        color: var(--green-text);
       }
       .down-arrow {
         width: 40px;
@@ -667,7 +673,7 @@
         font-size: 0.74rem;
         font-weight: 700;
         letter-spacing: 0.08em;
-        color: var(--leaf);
+        color: var(--leaf-text);
         font-family: var(--round);
       }
       .ing-card p {
@@ -682,7 +688,7 @@
         font-family: var(--round);
         font-weight: 700;
         font-size: 0.74rem;
-        color: var(--green-d);
+        color: var(--green-d-text);
         background: var(--mint);
         padding: 4px 12px;
         border-radius: 999px;
@@ -866,7 +872,7 @@
       }
       .voice .who span {
         font-size: 0.74rem;
-        color: var(--ink-50);
+        color: #6f776e;
       }
 
       /* ===== ranking / media ===== */
@@ -897,7 +903,7 @@
         font-weight: 900;
         font-size: 0.78rem;
         letter-spacing: 0.1em;
-        color: var(--citrus-d);
+        color: var(--citrus-text);
       }
       .rank-card h3 {
         font-family: var(--round);
@@ -926,7 +932,7 @@
         font-weight: 900;
         font-size: 0.92rem;
         letter-spacing: 0.04em;
-        color: var(--ink-50);
+        color: #6a7264;
         background: var(--cream);
         border: 1.5px solid var(--line);
         border-radius: 12px;
@@ -972,7 +978,7 @@
       .offer-price .was {
         font-family: var(--round);
         font-weight: 700;
-        color: var(--ink-50);
+        color: #6f776e;
         font-size: 1.05rem;
         text-decoration: line-through;
         text-decoration-color: var(--berry);
@@ -983,7 +989,7 @@
         font-weight: 900;
         font-size: 0.92rem;
         color: #fff;
-        background: var(--berry);
+        background: var(--berry-fill);
         padding: 5px 13px;
         border-radius: 999px;
         margin-bottom: 12px;
@@ -1014,7 +1020,7 @@
       .offer-now .tax2 {
         font-size: 0.72rem;
         font-weight: 500;
-        color: var(--ink-50);
+        color: #6f776e;
         margin-bottom: 12px;
         margin-left: 2px;
       }

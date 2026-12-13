@@ -46,6 +46,8 @@
         --navy: #2a2a3d;
         --gold: #b0894e;
         --gold-soft: #c9a86a;
+        --gold-text: #8a6c3d; /* AA text on --bg */
+        --gold-text-w: #8f7040; /* AA with white */
         --white: #ffffff;
         --ink-60: rgba(32, 32, 42, 0.62);
         --ink-45: rgba(32, 32, 42, 0.45);
@@ -114,7 +116,7 @@
         font-size: 0.7rem;
         letter-spacing: 0.42em;
         text-transform: uppercase;
-        color: var(--gold);
+        color: var(--gold-text);
         display: inline-block;
       }
       h2.section-title {
@@ -239,7 +241,7 @@
         font-family: var(--sans);
         font-size: 0.52rem;
         letter-spacing: 0.46em;
-        color: var(--gold);
+        color: var(--gold-text);
         font-weight: 500;
         margin-top: -2px;
         padding-left: 0.05em;
@@ -711,7 +713,7 @@
       .worry-tail em {
         font-family: var(--serif-lt);
         font-style: italic;
-        color: var(--gold);
+        color: var(--gold-text);
       }
 
       /* ============ EMPATHY / PROPOSAL ============ */
@@ -737,6 +739,9 @@
       }
       .empathy .eyebrow {
         margin-bottom: 24px;
+        /* This section's background is a little darker than --bg, so
+           --gold-text falls just short of AA here (measured 4.1). */
+        color: #806439;
       }
       .empathy h2 {
         font-family: var(--serif-jp);
@@ -822,7 +827,7 @@
         font-size: 0.64rem;
         letter-spacing: 0.28em;
         text-transform: uppercase;
-        color: var(--gold);
+        color: var(--gold-text);
         display: block;
         margin-bottom: 9px;
       }
@@ -840,7 +845,7 @@
         font-style: italic;
         font-weight: 500;
         font-size: 0.78em;
-        color: var(--gold);
+        color: var(--gold-text);
         margin-left: 0.4em;
       }
       .reason-body p {
@@ -1158,13 +1163,13 @@
       }
       .voice-meta .vinfo small {
         font-size: 0.68rem;
-        color: var(--ink-45);
+        color: #747479;
         letter-spacing: 0.04em;
       }
       .voices-disc {
         text-align: center;
         font-size: 0.68rem;
-        color: var(--ink-45);
+        color: #727073;
         margin-top: 30px;
         letter-spacing: 0.05em;
       }
@@ -1238,7 +1243,7 @@
       }
       .awards-disc {
         font-size: 0.64rem;
-        color: rgba(237, 230, 215, 0.42);
+        color: #959397;
         margin-top: 32px;
         letter-spacing: 0.06em;
       }
@@ -1428,7 +1433,7 @@
         top: -13px;
         left: 50%;
         transform: translateX(-50%);
-        background: var(--gold);
+        background: var(--gold-text-w);
         color: #fff;
         font-size: 0.66rem;
         font-weight: 700;
@@ -1448,14 +1453,14 @@
         font-family: var(--serif-lt);
         font-weight: 500;
         font-size: 1.9rem;
-        color: var(--ink-45);
+        color: #727073;
         text-decoration: line-through;
         text-decoration-color: var(--gold-soft);
         line-height: 1;
       }
       .price-was .ptax {
         font-size: 0.64rem;
-        color: var(--ink-45);
+        color: #727073;
         margin-top: 4px;
       }
       .price-now .pv {
@@ -1527,12 +1532,14 @@
         overflow-wrap: anywhere;
       }
       .price-terms .pt dd b {
-        color: var(--gold);
+        color: var(--gold-text-w);
         font-weight: 700;
       }
       .offer-note {
         font-size: 0.7rem;
-        color: var(--ink-45);
+        /* A shade darker than the other notes: the card behind this note
+           is not pure white at its edges (measured #f6f6f7). */
+        color: #6f6f74;
         line-height: 1.8;
         text-align: center;
         margin-top: 18px;
@@ -1587,7 +1594,7 @@
         font-family: var(--serif-lt);
         font-style: italic;
         font-size: 1.3rem;
-        color: var(--gold);
+        color: var(--gold-text);
         flex: none;
         line-height: 1.3;
       }

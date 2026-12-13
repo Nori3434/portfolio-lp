@@ -44,6 +44,7 @@
         --ink-700: #2b313c;
         --ink-500: #5a6473;
         --ink-400: #8b95a6;
+        --ink-400-text: #687387; /* AA text on --bg / --surface */
         --line: #e6eaf0;
         --line-strong: #d4dae3;
         --indigo: #3a4de0;
@@ -54,6 +55,7 @@
         --teal-050: #e6f7f4;
         --amber: #f5a623;
         --rose: #e85d75;
+        --rose-text: #de2041;
         --shadow-sm: 0 1px 2px rgba(14, 17, 22, 0.05);
         --shadow-md: 0 8px 24px -8px rgba(14, 17, 22, 0.14);
         --shadow-lg: 0 30px 60px -24px rgba(14, 17, 22, 0.45);
@@ -163,7 +165,7 @@
       }
       .note {
         font-size: 11.5px;
-        color: var(--ink-400);
+        color: var(--ink-400-text);
         letter-spacing: 0.02em;
         line-height: 1.6;
       }
@@ -957,7 +959,7 @@
         font-family: var(--font-en);
         font-weight: 800;
         font-size: 13px;
-        color: var(--rose);
+        color: var(--rose-text);
         letter-spacing: 0.06em;
         margin-bottom: 16px;
         display: inline-flex;
@@ -987,7 +989,7 @@
         padding-top: 14px;
         border-top: 1px dashed var(--line-strong);
         font-size: 12.5px;
-        color: var(--ink-400);
+        color: var(--ink-400-text);
         font-style: italic;
       }
 
@@ -1295,7 +1297,7 @@
       }
       .plan .pl-price .per {
         font-size: 13px;
-        color: var(--ink-400);
+        color: var(--ink-400-text);
         line-height: 1.4;
       }
       .plan .pl-price .free {
@@ -1326,7 +1328,7 @@
         font-size: 11px;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: var(--ink-400);
+        color: var(--ink-400-text);
         margin-bottom: 2px;
       }
       .plan .pl-list li {
@@ -1342,11 +1344,14 @@
         margin-top: 3px;
       }
       .plan .pl-list li.muted {
-        color: var(--ink-400);
+        color: var(--ink-400-text);
       }
       .price-foot {
         text-align: center;
         margin-top: 30px;
+        /* Darker than --ink-400-text: on wide screens this note sits on
+           the tinted part of the section background (measured #f0f2fa). */
+        color: #636e81;
       }
 
       /* ---------- voices ---------- */
@@ -1423,7 +1428,7 @@
       }
       .voice .vp .vmeta span {
         font-size: 12px;
-        color: var(--ink-400);
+        color: var(--ink-400-text);
         line-height: 1.5;
       }
 
@@ -3129,7 +3134,7 @@
                 >ので、抜け漏れの不安が減ったのが大きいです。
               </p>
               <div class="vp">
-                <span class="ava" style="background: #12b5a6">MK</span>
+                <span class="ava" style="background: #0d8379">MK</span>
                 <div class="vmeta">
                   <b>小林 美和 さん（仮名）</b>
                   <span>架空企業 Koto Works / PMO</span>
@@ -3200,7 +3205,7 @@
                 >。設定はノーコードで、現場のメンバーでも組めるのが助かります。
               </p>
               <div class="vp">
-                <span class="ava" style="background: #e85d75">SA</span>
+                <span class="ava" style="background: #e02847">SA</span>
                 <div class="vmeta">
                   <b>佐藤 彩 さん（仮名）</b>
                   <span>架空企業 BluePeak / ディレクター</span>
