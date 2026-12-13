@@ -1244,6 +1244,22 @@
       }
 
       /* ===== responsive ===== */
+      /* The art comes first in the HTML, so a partly loaded page never
+         shows the copy in the art's place on narrow screens. On wide
+         screens both parts are placed by column, the copy on the left.
+         The query is the exact opposite of the narrow one below, so widths
+         between whole pixels (browser zoom) are covered too. */
+      @media not all and (max-width: 900px) {
+        .hero-copy {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        .hero-art {
+          grid-column: 2;
+          grid-row: 1;
+        }
+      }
+
       @media (max-width: 900px) {
         .hero-grid {
           grid-template-columns: 1fr;
@@ -1254,17 +1270,18 @@
           width: clamp(84px, 24%, 110px);
         }
         .hero-copy {
+          /* Full width from the start, so the box does not move sideways
+             while the rest of the copy is still arriving. */
+          width: 100%;
           max-width: 600px;
           margin-inline: auto;
           text-align: center;
-          order: 2;
         }
         .hero-cta-row,
         .hero-trust {
           justify-content: center;
         }
         .hero-art {
-          order: 1;
           width: min(82%, 360px);
         }
         .eyebrow {
@@ -1397,73 +1414,7 @@
     <main id="top">
       <!-- ③ HERO -->
       <section class="hero" aria-labelledby="hero-h1">
-        <div class="hero-deco" aria-hidden="true">
-          <span class="blob b1"></span>
-          <span class="blob b2"></span>
-        </div>
         <div class="wrap hero-grid">
-          <div class="hero-copy reveal in">
-            <span class="eyebrow">国産大麦若葉のグリーンスムージー</span>
-            <h1 id="hero-h1">
-              足りない野菜、<br /><span class="pop">ごくっと</span
-              ><span class="g">習慣</span>に。
-            </h1>
-            <p class="hero-sub">
-              忙しい毎日でも、コップ1杯で野菜不足にうれしい習慣を。<br />国産大麦若葉に果物の甘みをあわせた、青くささのない、ごくごく飲めるおいしさ。
-            </p>
-            <div class="hero-cta-row">
-              <div class="hero-price">
-                <span class="lbl">初回限定</span>
-                <span class="yen"
-                  ><span class="small">¥</span><span class="big">980</span
-                  ><span class="tax"> 税込/送料無料</span></span
-                >
-              </div>
-            </div>
-            <div class="hero-cta-row" style="margin-top: 14px">
-              <a class="btn btn-big" href="#offer"
-                >まずは初回特価で試す<span class="sub">
-                  ／ いつでも解約OK</span
-                ></a
-              >
-            </div>
-            <div class="hero-trust">
-              <span class="chip"
-                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M5 12l4 4 10-10"
-                    stroke="#3fa34d"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  /></svg
-                >送料無料</span
-              >
-              <span class="chip"
-                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M5 12l4 4 10-10"
-                    stroke="#3fa34d"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  /></svg
-                >返金保証</span
-              >
-              <span class="chip"
-                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <path
-                    d="M5 12l4 4 10-10"
-                    stroke="#3fa34d"
-                    stroke-width="3"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  /></svg
-                >いつでも解約</span
-              >
-            </div>
-          </div>
-
           <!-- HERO ART: pouch + glass + leaves, self-drawn -->
           <div class="hero-art reveal in d1">
             <!-- ranking badge (※イメージ) -->
@@ -1749,6 +1700,75 @@
               </g>
             </svg>
           </div>
+
+          <div class="hero-copy reveal in">
+            <span class="eyebrow">国産大麦若葉のグリーンスムージー</span>
+            <h1 id="hero-h1">
+              足りない野菜、<br /><span class="pop">ごくっと</span
+              ><span class="g">習慣</span>に。
+            </h1>
+            <p class="hero-sub">
+              忙しい毎日でも、コップ1杯で野菜不足にうれしい習慣を。<br />国産大麦若葉に果物の甘みをあわせた、青くささのない、ごくごく飲めるおいしさ。
+            </p>
+            <div class="hero-cta-row">
+              <div class="hero-price">
+                <span class="lbl">初回限定</span>
+                <span class="yen"
+                  ><span class="small">¥</span><span class="big">980</span
+                  ><span class="tax"> 税込/送料無料</span></span
+                >
+              </div>
+            </div>
+            <div class="hero-cta-row" style="margin-top: 14px">
+              <a class="btn btn-big" href="#offer"
+                >まずは初回特価で試す<span class="sub">
+                  ／ いつでも解約OK</span
+                ></a
+              >
+            </div>
+            <div class="hero-trust">
+              <span class="chip"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12l4 4 10-10"
+                    stroke="#3fa34d"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+                >送料無料</span
+              >
+              <span class="chip"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12l4 4 10-10"
+                    stroke="#3fa34d"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+                >返金保証</span
+              >
+              <span class="chip"
+                ><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12l4 4 10-10"
+                    stroke="#3fa34d"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+                >いつでも解約</span
+              >
+            </div>
+          </div>
+        </div>
+        <!-- After the grid in the HTML: the lower shape is placed from the
+             bottom edge, so it must not be drawn before the hero has its
+             full height. Stacking is set by z-index, not by this order. -->
+        <div class="hero-deco" aria-hidden="true">
+          <span class="blob b1"></span>
+          <span class="blob b2"></span>
         </div>
       </section>
 

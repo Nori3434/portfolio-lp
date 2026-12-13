@@ -551,6 +551,22 @@
         color: var(--ink-45);
       }
 
+      /* The visual comes first in the HTML, so a partly loaded page never
+         shows the copy in the visual's place on narrow screens. On wide
+         screens both parts are placed by column, the copy on the left.
+         The query is the exact opposite of the narrow one below, so widths
+         between whole pixels (browser zoom) are covered too. */
+      @media not all and (max-width: 880px) {
+        .hero-copy {
+          grid-column: 1;
+          grid-row: 1;
+        }
+        .hero-visual {
+          grid-column: 2;
+          grid-row: 1;
+        }
+      }
+
       @media (max-width: 880px) {
         .hero-grid {
           grid-template-columns: 1fr;
@@ -561,10 +577,8 @@
         }
         .hero-copy {
           max-width: none;
-          order: 2;
         }
         .hero-visual {
-          order: 1;
           margin-bottom: 6px;
         }
         .bottle-stage {
@@ -1966,81 +1980,6 @@
       <!-- 2. HERO -->
       <section class="hero" aria-labelledby="hero-h">
         <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <div class="hero-rank reveal">
-              <svg viewBox="0 0 32 32" aria-hidden="true">
-                <circle
-                  cx="16"
-                  cy="16"
-                  r="14.5"
-                  fill="none"
-                  stroke="#C9A86A"
-                  stroke-width="1"
-                />
-                <path
-                  d="M16 7l2.3 4.9 5.4.6-4 3.7 1.1 5.3L16 19.4 11.2 21.5l1.1-5.3-4-3.7 5.4-.6z"
-                  fill="#B0894E"
-                />
-              </svg>
-              <span class="rk"
-                >夜用エイジングケア美容液<br /><b>EC売上ランキング 第1位</b>
-                ※イメージ</span
-              >
-            </div>
-            <div class="label reveal d1">Night Repair Serum</div>
-            <h1 id="hero-h" class="reveal d1">
-              眠っている間に、<br /><span class="gl">ハリ</span>宣言<span
-                class="ndrop"
-                >。</span
-              >
-            </h1>
-            <p class="hero-sub reveal d2">NOCTÉLA リンクルナイトリペアセラム</p>
-            <p class="hero-prod reveal d2">
-              純粋レチノール ×
-              ヒト幹細胞培養液エキス（整肌）配合・<b>夜用美容液</b>／30mL
-            </p>
-            <div class="key-claim reveal d2">
-              <span class="kc-x">夜</span>
-              <p>
-                うるおいを与えてキメを整え、<b>乾燥による小じわを目立たなくする</b>。<br />明日の肌を、夜のうちに仕込む濃密ナイトケア。
-              </p>
-            </div>
-            <a href="#offer" class="cta-primary reveal d3">
-              <span class="cta-main">初回<em>¥1,980</em>で試す</span>
-              <span class="cta-sub">通常 ¥8,800 → 77%OFF ／ 送料無料</span>
-            </a>
-            <p class="hero-cta-note reveal d3">
-              いつでも解約OK ／ 30日間全額返金保証つき
-            </p>
-
-            <div class="trust-row reveal d4">
-              <div class="ti">
-                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
-                  <path d="M3 7h13v8H3z" />
-                  <path d="M16 9h3l2 2.5V15h-5z" />
-                  <circle cx="7" cy="17" r="1.6" />
-                  <circle cx="17.5" cy="17" r="1.6" />
-                </svg>
-                <span>全国 送料無料</span>
-              </div>
-              <div class="ti">
-                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
-                  <path d="M12 3l7 3v5c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6z" />
-                  <path d="M9 12l2 2 4-4" />
-                </svg>
-                <span>30日間 返金保証</span>
-              </div>
-              <div class="ti">
-                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
-                  <path d="M5 12a7 7 0 1 1 2.5 5.4" />
-                  <path d="M5 12H3m2 0V9" />
-                  <path d="M5 12l2.5 2.5" />
-                </svg>
-                <span>解約 いつでも自由</span>
-              </div>
-            </div>
-          </div>
-
           <div class="hero-visual reveal d2">
             <div class="bottle-stage bottle-float">
               <div class="bottle-halo"></div>
@@ -2202,6 +2141,81 @@
               </svg>
             </div>
             <span class="v-caption">RETINOL × STEM-CELL</span>
+          </div>
+
+          <div class="hero-copy">
+            <div class="hero-rank reveal">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <circle
+                  cx="16"
+                  cy="16"
+                  r="14.5"
+                  fill="none"
+                  stroke="#C9A86A"
+                  stroke-width="1"
+                />
+                <path
+                  d="M16 7l2.3 4.9 5.4.6-4 3.7 1.1 5.3L16 19.4 11.2 21.5l1.1-5.3-4-3.7 5.4-.6z"
+                  fill="#B0894E"
+                />
+              </svg>
+              <span class="rk"
+                >夜用エイジングケア美容液<br /><b>EC売上ランキング 第1位</b>
+                ※イメージ</span
+              >
+            </div>
+            <div class="label reveal d1">Night Repair Serum</div>
+            <h1 id="hero-h" class="reveal d1">
+              眠っている間に、<br /><span class="gl">ハリ</span>宣言<span
+                class="ndrop"
+                >。</span
+              >
+            </h1>
+            <p class="hero-sub reveal d2">NOCTÉLA リンクルナイトリペアセラム</p>
+            <p class="hero-prod reveal d2">
+              純粋レチノール ×
+              ヒト幹細胞培養液エキス（整肌）配合・<b>夜用美容液</b>／30mL
+            </p>
+            <div class="key-claim reveal d2">
+              <span class="kc-x">夜</span>
+              <p>
+                うるおいを与えてキメを整え、<b>乾燥による小じわを目立たなくする</b>。<br />明日の肌を、夜のうちに仕込む濃密ナイトケア。
+              </p>
+            </div>
+            <a href="#offer" class="cta-primary reveal d3">
+              <span class="cta-main">初回<em>¥1,980</em>で試す</span>
+              <span class="cta-sub">通常 ¥8,800 → 77%OFF ／ 送料無料</span>
+            </a>
+            <p class="hero-cta-note reveal d3">
+              いつでも解約OK ／ 30日間全額返金保証つき
+            </p>
+
+            <div class="trust-row reveal d4">
+              <div class="ti">
+                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
+                  <path d="M3 7h13v8H3z" />
+                  <path d="M16 9h3l2 2.5V15h-5z" />
+                  <circle cx="7" cy="17" r="1.6" />
+                  <circle cx="17.5" cy="17" r="1.6" />
+                </svg>
+                <span>全国 送料無料</span>
+              </div>
+              <div class="ti">
+                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
+                  <path d="M12 3l7 3v5c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+                <span>30日間 返金保証</span>
+              </div>
+              <div class="ti">
+                <svg viewBox="0 0 24 24" aria-hidden="true" stroke-width="1.3">
+                  <path d="M5 12a7 7 0 1 1 2.5 5.4" />
+                  <path d="M5 12H3m2 0V9" />
+                  <path d="M5 12l2.5 2.5" />
+                </svg>
+                <span>解約 いつでも自由</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>
