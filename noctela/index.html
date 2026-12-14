@@ -241,7 +241,9 @@
         font-family: var(--sans);
         font-size: 0.52rem;
         letter-spacing: 0.46em;
-        color: var(--gold-text);
+        /* Darker than --gold-text: the header is see-through, so this label
+           also has to read over the dark sections that scroll under it. */
+        color: #69522e;
         font-weight: 500;
         margin-top: -2px;
         padding-left: 0.05em;
@@ -259,7 +261,7 @@
         white-space: nowrap;
       }
       .nav-cta:hover {
-        background: var(--gold);
+        background: var(--gold-text-w);
       }
       @media (max-width: 600px) {
         .nav-cta {
@@ -1954,7 +1956,10 @@
         margin: 0 0.1em;
       }
       .sticky-btn:active {
-        background: var(--gold);
+        background: var(--gold-text-w);
+      }
+      .sticky-btn:active em {
+        color: #fff;
       }
       @media (max-width: 880px) {
         .sticky-cta {
