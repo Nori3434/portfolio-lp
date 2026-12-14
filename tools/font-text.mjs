@@ -4,7 +4,7 @@
 // LP の文言を変えたら、公開する前に必ず実行する。text= に入っていない文字は、
 // Web フォントではなく端末のフォントで表示されてしまう。
 //
-//   node tools/font-text.mjs           LP 5本の index.html を書き換える（通信あり）
+//   node tools/font-text.mjs           LP 6本の index.html を書き換える（通信あり）
 //   node tools/font-text.mjs --check   書き換えが要るかどうかだけ調べる（要るときは終了コード 1）
 //   node --test tools/font-text.test.mjs
 //
@@ -17,7 +17,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
-const PAGES = ["noctela", "greena-aojiru", "grynd-gym", "move-academy", "fluxa-saas"];
+const PAGES = ["noctela", "greena-aojiru", "grynd-gym", "move-academy", "fluxa-saas", "yorudashi-kiji"];
 const FONT_URL = /https:\/\/fonts\.googleapis\.com\/css2\?[^"]+/g;
 // 新しいブラウザとして頼むと、文字の範囲ごとに分かれた CSS（unicode-range つき）が返る
 const USER_AGENT =

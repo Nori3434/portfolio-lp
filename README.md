@@ -13,12 +13,13 @@
 | `grynd-gym/` | GRYND — 完全個室パーソナルジムの LP（10セクション） | Anton / Archivo / Noto Sans JP |
 | `move-academy/` | MOVÉ Academy — 動画編集のオンライン講座の LP（11セクション） | Noto Serif JP / Noto Sans JP |
 | `fluxa-saas/` | FLUXA — タスク・プロジェクト管理 SaaS の LP（8セクション） | Manrope / Noto Sans JP |
+| `yorudashi-kiji/` | YORUDASHI — 水出しコーヒー定期便の記事 LP（記事風の広告ページ。蛍光マーカー・本文中の CTA・比較表の横スクロール・口コミ・FAQ・追従ボタン） | Zen Kaku Gothic New / Noto Sans JP |
 | `index.html` | ポートフォリオのトップ（制作物の一覧） | |
 | `works/` | 制作実績の紹介ページ | |
 
 ## 実装
 
-LP 5本は同じ方針で書いている。
+LP 6本は同じ方針で書いている。
 
 - 静的 HTML 1ファイル。CSS と JavaScript はインライン。ビルドなし、外部の JavaScript ライブラリなし（外から読み込むのは Google Fonts だけ）
 - レイアウトは CSS Grid と Flexbox。カスタムプロパティと `clamp()` を使い、`@media` でスマホ・タブレット・PC に対応
