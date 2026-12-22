@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c47d2c'/><text x='16' y='23.5' font-family='sans-serif' font-size='21' font-weight='700' text-anchor='middle' fill='%23ffffff'>P</text></svg>" />
+    <title>Webコーダー・マークアップエンジニア ポートフォリオ</title>
+    <meta
+      name="description"
+      content="Webコーダー・マークアップエンジニアのポートフォリオ。Web制作会社で担当した実案件、自主制作のLP、スキル、現職での担当業務を掲載しています。"
+    />
+    <meta name="robots" content="noindex" />
+    <style>
+      :root {
+        --bg: #faf8f3;
+        --panel: #fffdf9;
+        --ink: #1c1a17;
+        --muted: #6f6a62;
+        --line: #e7e1d6;
+        --accent: #c47d2c;
+        --accent-ink: #9a5f18;
+        --shadow:
+          0 1px 2px rgba(28, 26, 23, 0.04),
+          0 12px 32px -12px rgba(28, 26, 23, 0.18);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+          "Hiragino Sans", "Noto Sans JP", "Segoe UI", sans-serif;
+        line-height: 1.8;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: var(--accent-ink);
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* header */
+      .site-header {
+        padding: 30px 0 8px;
+      }
+      .name {
+        font-size: 22px;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+      }
+      .name small {
+        margin-left: 10px;
+        font-size: 13px;
+        font-weight: 400;
+        color: var(--muted);
+        letter-spacing: 0.04em;
+      }
+      .role {
+        margin-top: 2px;
+        font-size: 13px;
+        color: var(--muted);
+        letter-spacing: 0.04em;
+      }
+
+      /* hero */
+      .hero {
+        padding: 40px 0 36px;
+        border-bottom: 1px solid var(--line);
+      }
+      .hero h1 {
+        font-size: clamp(26px, 4.6vw, 40px);
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        font-weight: 800;
+        max-width: 22ch;
+      }
+      .hero h1 em {
+        font-style: normal;
+        color: var(--accent-ink);
+      }
+      .hero p {
+        margin-top: 18px;
+        font-size: clamp(15px, 2vw, 16.5px);
+        max-width: 62ch;
+      }
+      .tags {
+        margin-top: 22px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        list-style: none;
+      }
+      .tags li {
+        font-size: 12.5px;
+        color: #985d18;
+        background: #f6ecdc;
+        border: 1px solid #ecdcc2;
+        border-radius: 999px;
+        padding: 4px 13px;
+      }
+
+      /* sections */
+      .sec {
+        padding: 44px 0 4px;
+      }
+      .sec-label {
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        color: var(--muted);
+        text-transform: uppercase;
+        font-weight: 700;
+      }
+      .sec h2 {
+        margin-top: 4px;
+        font-size: clamp(20px, 3vw, 24px);
+        letter-spacing: -0.01em;
+      }
+      .sec h3 {
+        margin-top: 30px;
+        font-size: 16px;
+      }
+      .sec-note {
+        margin-top: 8px;
+        font-size: 13.5px;
+        color: var(--muted);
+        max-width: 70ch;
+      }
+
+      /* can-do */
+      .points {
+        margin-top: 20px;
+        display: grid;
+        gap: 16px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        list-style: none;
+      }
+      .points li {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px 20px 20px;
+      }
+      .points strong {
+        display: block;
+        font-size: 16px;
+      }
+      .points p {
+        margin-top: 6px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      /* skills */
+      .skills {
+        margin-top: 20px;
+        border-top: 1px solid var(--line);
+      }
+      .skills div {
+        display: grid;
+        grid-template-columns: 11em 1fr;
+        gap: 16px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+        font-size: 14.5px;
+      }
+      .skills dt {
+        font-weight: 700;
+      }
+
+      /* works */
+      .grid {
+        margin-top: 16px;
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        list-style: none;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        text-decoration: none;
+        color: inherit;
+        box-shadow: var(--shadow);
+        transition:
+          transform 0.3s,
+          border-color 0.3s;
+      }
+      .card:hover,
+      .card:focus-visible {
+        transform: translateY(-4px);
+        border-color: #dcd2c1;
+      }
+      .thumb {
+        aspect-ratio: 16/10;
+        overflow: hidden;
+        background: #efe9df;
+      }
+      .thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+        display: block;
+      }
+      .thumb.fallback {
+        display: grid;
+        place-content: center;
+        background: radial-gradient(120% 120% at 20% 0%, #2a3550, #161d2e 70%);
+        font-weight: 800;
+        font-size: 40px;
+        letter-spacing: -0.02em;
+        color: #eaf0ff;
+      }
+      .thumb.fallback b {
+        color: #7fa6ff;
+      }
+      .meta {
+        padding: 14px 18px 18px;
+      }
+      .meta .title {
+        display: block;
+        font-weight: 800;
+        font-size: 16.5px;
+      }
+      .meta .spec {
+        display: block;
+        margin-top: 2px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .meta .go {
+        display: block;
+        margin-top: 8px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--accent-ink);
+      }
+      .notes {
+        margin-top: 14px;
+        padding-left: 1.3em;
+        font-size: 14.5px;
+        max-width: 74ch;
+      }
+      .notes li + li {
+        margin-top: 4px;
+      }
+
+      /* fill-in box: delete before publishing */
+      .todo {
+        margin-top: 16px;
+        padding: 14px 18px;
+        border: 2px dashed #d9a441;
+        border-radius: 12px;
+        background: #fff7e0;
+        font-size: 14px;
+      }
+      .name .todo {
+        display: inline-block;
+        margin-top: 0;
+        padding: 4px 14px;
+        font-weight: 700;
+        letter-spacing: 0;
+      }
+
+      /* footer */
+      .site-footer {
+        margin-top: 52px;
+        border-top: 1px solid var(--line);
+        padding: 28px 0 56px;
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+      .site-footer p + p {
+        margin-top: 6px;
+      }
+
+      @media (max-width: 560px) {
+        .skills div {
+          grid-template-columns: 1fr;
+          gap: 2px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card {
+          transition: none;
+        }
+        .card:hover,
+        .card:focus-visible {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site-header">
+        <p class="name"><span class="todo">【公開前に氏名を入れて、この枠を消す】</span></p>
+        <p class="role">Webコーダー／マークアップエンジニア｜福岡</p>
+      </header>
+
+      <main>
+        <section class="hero">
+          <h1>広告LPとWebサイトの実装を、<em>計測と運用まで</em>担当しています。</h1>
+          <p>
+            Web制作会社でのコーダー経験を経て、現在は事業会社で記事LP・ECサイトの実装を担当しています（Web制作の実務は通算約3年）。HTML／CSSでの実装を軸に、計測タグの設置、ECカートへの組み込み、サーバー・ドメインの運用まで対応します。
+          </p>
+          <ul class="tags" aria-label="主なスキル">
+            <li>HTML</li>
+            <li>CSS（SCSS）</li>
+            <li>JavaScript</li>
+            <li>WordPress</li>
+            <li>Shopify</li>
+            <li>ecforce</li>
+            <li>Googleタグマネージャー</li>
+          </ul>
+        </section>
+
+        <section class="sec" aria-labelledby="h-can">
+          <p class="sec-label">What I do</p>
+          <h2 id="h-can">できること</h2>
+          <ul class="points">
+            <li>
+              <strong>デザインどおりに、崩れずに動く実装</strong>
+              <p>
+                デザインカンプからのコーディングとレスポンシブ対応。アニメーション、動画、アンケートの段階表示など、動きのある部分も実装します。
+              </p>
+            </li>
+            <li>
+              <strong>計測とECまでつなぐ</strong>
+              <p>
+                Googleタグマネージャー・Metaピクセルの設置と動作確認、ecforce・makeshop・Shopify・WordPressへのLP実装まで担当しています。
+              </p>
+            </li>
+            <li>
+              <strong>公開後の運用</strong>
+              <p>
+                レンタルサーバー・ドメイン・メールの管理と移行。Claude
+                Codeを使い、制作の定型作業を自動化するツールも自作しています。
+              </p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="sec" aria-labelledby="h-skill">
+          <p class="sec-label">Skills</p>
+          <h2 id="h-skill">スキル</h2>
+          <dl class="skills">
+            <div>
+              <dt>マークアップ</dt>
+              <dd>HTML5、CSS3（SCSS）、レスポンシブ対応、CSS Grid／Flexbox</dd>
+            </div>
+            <div>
+              <dt>JavaScript</dt>
+              <dd>
+                JavaScript・jQueryでのUI実装（スクロールに合わせた表示、アコーディオン、段階表示など）
+              </dd>
+            </div>
+            <div>
+              <dt>CMS・EC</dt>
+              <dd>WordPress、Shopify、ecforce、makeshop、Squad beyond</dd>
+            </div>
+            <div>
+              <dt>計測</dt>
+              <dd>Googleタグマネージャー、Metaピクセル（ベースコードの設置）</dd>
+            </div>
+            <div>
+              <dt>サーバー・ドメイン</dt>
+              <dd>Xserver、DNS設定、ドメイン移管、メール移行</dd>
+            </div>
+            <div>
+              <dt>ツール</dt>
+              <dd>
+                Git／GitHub、Visual Studio Code、Figma、Photoshop、Illustrator、Claude
+                Code
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="sec" aria-labelledby="h-works">
+          <p class="sec-label">Works</p>
+          <h2 id="h-works">制作物</h2>
+
+          <h3>Web制作会社で担当した実案件（2020年8月〜2022年3月）</h3>
+          <p class="sec-note">
+            担当はコーディングです（デザインは支給）。守秘のため店名・地名を伏せ、ロゴや写真の一部をぼかして掲載しています。いずれも現在は公開終了、またはリニューアル済みです。
+          </p>
+          <ul class="grid">
+            <li>
+              <a class="card" href="../works/#stay">
+                <span class="thumb">
+                  <img
+                    src="../works/img/stay-thumb.webp"
+                    width="800"
+                    height="500"
+                    alt="宿泊施設（ゲストハウス）のサイトのトップ画面"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">宿泊施設のサイト</span>
+                  <span class="spec">3ページ｜HTML／SCSS、jQuery、bxSlider</span>
+                  <span class="go">画面を見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../works/#bakery">
+                <span class="thumb">
+                  <img
+                    src="../works/img/bakery-thumb.webp"
+                    width="800"
+                    height="500"
+                    alt="パンメーカーのコーポレートサイトのトップ画面"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">パンメーカーのコーポレートサイト</span>
+                  <span class="spec"
+                    >7ページ｜HTML／SCSS、jQuery、bxSlider、drawer.js</span
+                  >
+                  <span class="go">画面を見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../works/#lp">
+                <span class="thumb">
+                  <img
+                    src="../works/img/lp-thumb.webp"
+                    width="800"
+                    height="500"
+                    alt="カフェの通販商品LPのトップ画面"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">カフェの通販商品LP</span>
+                  <span class="spec"
+                    >2ページ｜HTML／SCSS、jQuery、bxSlider、Adobe Fonts</span
+                  >
+                  <span class="go">画面を見る →</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <h3>自主制作のLP（5本）</h3>
+          <p class="sec-note">
+            実在ブランドの無断掲載を避けるため、商品・サービスはすべて架空です。5本とも同じ方針で実装しています。
+          </p>
+          <ul class="notes">
+            <li>
+              静的なHTML
+              1ファイル。外部のJavaScriptライブラリは使わず、読み込むのはGoogle
+              Fontsだけです
+            </li>
+            <li>
+              レイアウトはCSS GridとFlexbox。カスタムプロパティと
+              <code>clamp()</code> でスマホ・タブレット・PCに対応
+            </li>
+            <li>図版はインラインSVG（LP内に画像ファイルなし）</li>
+            <li>
+              JavaScriptは各100行ほど。IntersectionObserverでのスクロール表示、FAQのアコーディオン（<code>aria-expanded</code>／<code>aria-controls</code>）、スマホ用の固定CTA
+            </li>
+            <li>
+              <code>prefers-reduced-motion</code>
+              に対応し、header／main／footerのランドマークを付けています
+            </li>
+          </ul>
+          <ul class="grid">
+            <li>
+              <a class="card" href="../noctela/">
+                <span class="thumb">
+                  <img
+                    src="../noctela/_cover/cover-wide.webp"
+                    width="800"
+                    height="562"
+                    alt="NOCTÉLAのLPのファーストビュー"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">NOCTÉLA</span>
+                  <span class="spec">夜用美容液のLP｜12セクション</span>
+                  <span class="go">ページを見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../greena-aojiru/">
+                <span class="thumb">
+                  <img
+                    src="../_covers/GREENA-LP-cover.webp"
+                    width="800"
+                    height="625"
+                    alt="GREENAのLPのファーストビュー"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">GREENA</span>
+                  <span class="spec">グリーンスムージーのLP｜9セクション</span>
+                  <span class="go">ページを見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../grynd-gym/">
+                <span class="thumb">
+                  <img
+                    src="../_covers/GRYND-LP-cover.webp"
+                    width="800"
+                    height="625"
+                    alt="GRYNDのLPのファーストビュー"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">GRYND</span>
+                  <span class="spec">パーソナルジムのLP｜10セクション</span>
+                  <span class="go">ページを見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../move-academy/">
+                <span class="thumb">
+                  <img
+                    src="../_covers/MOVE-LP-cover.webp"
+                    width="800"
+                    height="625"
+                    alt="MOVÉ AcademyのLPのファーストビュー"
+                    loading="lazy"
+                  />
+                </span>
+                <span class="meta">
+                  <span class="title">MOVÉ Academy</span>
+                  <span class="spec">動画編集オンライン講座のLP｜11セクション</span>
+                  <span class="go">ページを見る →</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="card" href="../fluxa-saas/">
+                <span class="thumb fallback" aria-hidden="true"
+                  ><span>flu<b>x</b>a</span></span
+                >
+                <span class="meta">
+                  <span class="title">FLUXA</span>
+                  <span class="spec">タスク管理SaaSのLP｜8セクション</span>
+                  <span class="go">ページを見る →</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+
+          <h3>ツール</h3>
+          <ul class="notes">
+            <li>
+              <a
+                href="https://github.com/nori3434/portfolio-lp/blob/main/tools/font-text.mjs"
+                >font-text.mjs</a
+              >：Google
+              Fontsの読み込みを、そのページに出てくる文字だけに絞るNode.jsのスクリプト（テスト付き）
+            </li>
+            <li>
+              ソースコード一式：<a href="https://github.com/nori3434/portfolio-lp"
+                >github.com/nori3434/portfolio-lp</a
+              >
+            </li>
+          </ul>
+        </section>
+
+        <section class="sec" aria-labelledby="h-job">
+          <p class="sec-label">Current job</p>
+          <h2 id="h-job">現職での担当</h2>
+          <p class="sec-note">
+            2025年8月から事業会社でWebの実装を担当しています。業務のコードと取引先の名前は掲載していません。
+          </p>
+          <ul class="notes">
+            <li>
+              記事LPの実装：新規制作と修正を合わせて月5〜10本。アニメーション、動画、アンケートの段階表示（回答に応じて次のセクションを表示）などを実装
+            </li>
+            <li>
+              納品フローの整備：記事データをHTML／CSS／画像に書き出し、外部サーバーやWordPressで公開できる形にするツールを自作
+            </li>
+            <li>
+              計測タグ：Metaピクセルのベースコード設置と発火確認、Googleタグマネージャーでのイベント設定
+            </li>
+            <li>EC：ecforce・makeshop・ShopifyでのLP・商品ページの構築</li>
+            <li>
+              サーバー・ドメイン：レンタルサーバー7契約の見直し、ドメイン移管、メール13アカウントの移行
+            </li>
+          </ul>
+        </section>
+
+        <section class="sec" aria-labelledby="h-how">
+          <p class="sec-label">How I work</p>
+          <h2 id="h-how">制作の進め方とAIの使い方</h2>
+          <p class="todo">
+            【公開前に記入して、この枠を消す】このページと自主制作のLPで、AIツールをどこまで使い、どこを自分で書いた・直したかを2〜3行で書いてください。面接で聞かれたときに、同じ内容を自分の言葉で説明できる書き方にします。
+          </p>
+        </section>
+
+        <section class="sec" aria-labelledby="h-learn">
+          <p class="sec-label">Learning</p>
+          <h2 id="h-learn">学習中のこと</h2>
+          <p class="sec-note">
+            JavaScriptを基礎から学び直しています。学習で作った部品は、できたものからこのページに追加します。
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>連絡先は応募書類に記載しています。</p>
+        <p>
+          GitHub：<a href="https://github.com/nori3434">github.com/nori3434</a>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
